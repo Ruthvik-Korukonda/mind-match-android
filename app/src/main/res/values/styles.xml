@@ -1,0 +1,28 @@
+<resources>
+    <style name="NeonButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:padding">14dp</item>
+        <item name="android:background">@drawable/neon_button_ripple</item>
+    </style>
+
+    <style name="NeonHeader">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+
+    <style name="NeonSubHeader">
+        <item name="android:textColor">@color/semi_white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+        <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+            <!-- Other common theme attributes -->
+            <!-- e.g., <item name="android:statusBarColor">@color/your_light_status_bar_color</item> -->
+            <!-- Do NOT put windowLightStatusBar here if you want it only for API 23+ -->
+        </style>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neon_blue">#00FFFF</color>
+    <color name="neon_pink">#FF00FF</color>
+    <color name="neon_green">#39FF14</color>
+    <color name="neon_purple">#9D00FF</color>
+    <color name="semi_white">#80FFFFFF</color>
+    <color name="background_dark">#121212</color>
+    <color name="background_dark_secondary">#1A1A2E</color>
+    <color name="text_light">#FFFFFF</color>
+    <color name="text_dark">#000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
