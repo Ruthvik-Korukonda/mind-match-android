@@ -158,6 +158,16 @@ git clone https://github.com/Ruthvik-Korukonda/mind-match-android.git
 
 https://github.com/Ruthvik-Korukonda/image-preference-backend
 
+## Contributors
+
+This project was developed collaboratively by:
+
+- Ruthvik Korukonda
+- Sai Ram Boddu
+- Bheemavarapu Bhavya
+- Hemanth Yedla
+- Charan
+
 ## Future Improvements
 
 - Improve the user interface and interaction experience.
